@@ -48,6 +48,7 @@
   ],
   "pnpm": {
     "overrides": {
+      "happy-dom>ws": "^8.23.0",
       "markdownlint>re2js": "^2.8.7"
     },
     "ignoredOptionalDependencies": [
